@@ -85,7 +85,7 @@ void searchNote() {
         return;
     }
 
-    getchar(); // clear newline
+    getchar(); 
     char input[MAX_CONTENT];
     printf("Enter note number or keyword to search: ");
     fgets(input, MAX_CONTENT, stdin);
@@ -141,7 +141,7 @@ void editNote() {
     }
     Note *n = &notes[num - 1];
 
-    getchar(); // clear newline
+    getchar(); 
     printf("Edit title? (y/n): ");
     char ch = getchar();
     getchar();
@@ -249,7 +249,7 @@ void saveToFile() {
 
 //--------------------------- MAIN MENU ---------------------------------
 int main() {
-    // Start fresh: don't load previous notes
+    // Doesn't load previous notes
     // loadFromFile();
 
     int choice;
